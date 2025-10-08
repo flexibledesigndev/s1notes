@@ -1,0 +1,43 @@
+## Gravity Form css
+
+.gform_validation_errors ,
+.validation_message {
+    display: none !important;
+}
+.gform_validation_errors + form .gfield_error input,
+.gform_validation_errors + form .gfield_error select,
+.gform_validation_errors + form .gfield_error textarea {
+    border: 2px solid red !important;
+}
+
+
+
+## WP ROCKET
+Exclude(minifiy css):
+/wp-content/plugins/business-reviews-bundle/assets/css/public-main.css
+/wp-content/plugins/business-reviews-bundle/assets/css/public-swiper.min.css
+
+Optimize delivery(Remove unused css):
+/wp-content/plugins/elementor/assets/css/frontend.min.css
+/wp-content/plugins/elementor-pro/assets/css/frontend.min.css
+/wp-content/plugins/elementor/assets/lib/swiper/css/swiper.min.css
+/wp-content/plugins/elementor/assets/lib/animations/animations.min.css
+/wp-content/plugins/elementor/assets/css/widget-icon-box.min.css
+/wp-content/plugins/elementor/assets/css/widget-heading.min.css
+/wp-content/plugins/elementor/assets/css/widget-image.min.css
+/wp-content/plugins/elementor/assets/css/widget-button.min.css
+/wp-content/plugins/elementor/assets/css/widget-divider.min.css
+/wp-content/plugins/elementor/assets/css/widget-text-editor.min.css
+/wp-content/themes/(.*)/style.css
+https://www.lowelawgroup.com/wp-content/plugins/business-reviews-bundle/assets/css/public-main.css
+https://www.lowelawgroup.com/wp-content/plugins/business-reviews-bundle/assets/css/public-swiper.min.css
+
+function.php
+Disables WP Rocket’s automatic deletion of SaaS-related data, ensuring those settings stay intact.
+add_filter( 'rocket_saas_deletion_enabled', '__return_false' );
+
+
+
+
+
+
