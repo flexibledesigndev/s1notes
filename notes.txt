@@ -31,10 +31,22 @@ Optimize delivery(Remove unused css):
 /wp-content/themes/(.*)/style.css
 https://www.lowelawgroup.com/wp-content/plugins/business-reviews-bundle/assets/css/public-main.css
 https://www.lowelawgroup.com/wp-content/plugins/business-reviews-bundle/assets/css/public-swiper.min.css
+/gravityforms/
+/style.css
+gform_wrapper
+gform_validation_error
+.gform_body
+.gform_fields
+.gfield_error
+.gfield_required
+.validation_message
 
 function.php
 Disables WP Rocket’s automatic deletion of SaaS-related data, ensuring those settings stay intact.
 add_filter( 'rocket_saas_deletion_enabled', '__return_false' );
+
+#ultimate: 76d13ea2bdec36dfa296328be3b29b91
+
 
 
 
